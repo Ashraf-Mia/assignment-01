@@ -144,6 +144,7 @@ header .hero p {
     font-weight:400;
 }
 /* speakers section end */
+/* spot section style */
 .secure-spot{
     text-align: center;
 }
@@ -151,12 +152,85 @@ header .hero p {
     display: flex;
     justify-content: center;
     gap: 24px;
-}
-.spot-card-container .spot-card{
-    border: 1px solid #E5E7EB;
-    
+    padding: 48px 0 80px 0;
 }
 
-/* spot section style */
+.spot-card-container .spot-card{
+    border: 1px solid #E5E7EB;
+     width: 370px;
+     border-radius: 10px;
+     text-align: left;
+     padding: 32px;
+}
+.spot-card-container .spot-card h5{
+    font-size: 13px;
+    font-weight: 600;
+    color: #888888;
+    padding-top: 8px;
+}
+.spot-card-container .spot-card h2{
+    font-size: 44px;
+    font-weight: 700;
+    color: #0D1B2A;
+    padding: 5px 0;
+}
+
+.spot-card-container .spot-card h6{
+    font-size: 13px;
+    font-weight: 400;
+    color: #888888;
+    padding-bottom:20px ;
+}
+.spot-card-container .spot-card .card-ul{
+    font-size: 14px;
+    font-weight: 500;
+    color: #333333;
+    padding: 20px 0 20px 16px;
+    border-top: 1px solid #E5E7EB;
+    
+}
+.spot-card-container .spot-card .card-ul ul li{
+    padding-bottom: 8px;
+    color: #333333;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.spot-card-container .spot-card .card-ul li::marker{
+    color: #2563EB ;
+}
+
+
+.card-button{
+    color:#2563EB ;
+    font-size: 14px;
+    font-weight: 600;
+    padding:11px 100px ;
+    border: 1px solid #2563EB ;
+    border-radius: 10px;
+    text-align: center;
+    display: block;
+    margin: auto;
+    background-color: white;
+}
+
+/* card pro style */
+.card-pro{
+    background-color: #0D1B2A ;
+}
+.spot-card.card-pro h5{
+    color:#93C5FD ;
+}
+.spot-card.card-pro h2, .spot-card.card-pro h6, .spot-card.card-pro .card-ul ul li{
+    color:white;
+}
+.spot-card.card-pro .card-button{
+    background-color: #2563EB;
+    color: white;
+}
+.card-button-team{
+    background-color: #2563EB;
+    color: white;
+}
 
 /* spot section end */
