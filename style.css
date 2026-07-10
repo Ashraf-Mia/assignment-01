@@ -186,7 +186,7 @@ header .hero p {
     font-weight: 500;
     color: #333333;
     padding: 20px 0 20px 16px;
-    border-top: 1px solid #E5E7EB;
+    border-top: 0.5px solid #E5E7EB;
     
 }
 .spot-card-container .spot-card .card-ul ul li{
@@ -228,9 +228,66 @@ header .hero p {
     background-color: #2563EB;
     color: white;
 }
-.card-button-team{
-    background-color: #2563EB;
-    color: white;
+
+.spot-card.card-pro .card-ul{
+    border-top: 0.5px solid rgba(255, 255, 255,10%);
 }
 
+/* card-team style */
+
+.card-team{
+    background-color: #F8F9FB; 
+}
+
+.spot-card.card-team .card-button{
+    background-color: #F8F9FB;
+    border: 1px solid #0D1B2A;
+    color: #0D1B2A;
+}
 /* spot section end */
+
+
+/* footer section style */
+footer{
+    background-color: #0D1B2A;
+}
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0 25px 0;
+}
+.social-icon{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+footer .social-icon a{
+    color: white;
+    font-size: 24px;
+}
+
+footer .social-icon a:hover{
+    color:white;
+    font-size: 28px;
+}
+
+/* copy right style */
+.copy-right-container{
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    font-weight: 100;
+    color: #FFFFFF;
+    border-top: 0.2px solid rgb(229, 231, 235, 8%) ;
+    padding:20px 0 ;
+}
+.copy-right-container .privacy-content ul{
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    list-style: none;
+    gap:24px ;
+    
+}
+
