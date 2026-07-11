@@ -26,7 +26,7 @@ section {
   font-size: 14px;
   font-weight: 400;
 }
-.reguler-16 {
+.regular-16 {
   font-size: 16px;
   font-weight: 400;
 }
@@ -43,6 +43,7 @@ section {
   text-decoration: none;
   list-style: none;
   gap: 24px;
+  cursor: pointer;
 }
 .button-1 {
   font-size: 16px;
@@ -52,6 +53,11 @@ section {
   padding: 12px 41px;
   border: none;
   border-radius: 10px;
+  cursor: pointer;
+}
+.button-1:hover {
+  background-color: #0044ff;
+  padding: 14px 43px;
 }
 
 
@@ -70,17 +76,21 @@ header {
   background-repeat: no-repeat;
   background-size: cover;
 }
-header .hero {
+header .hero-parent {
+   display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
   text-align: center;
   padding: 136px 0 79px 0;
 }
-header .hero h1 {
+header .hero-parent h1 {
   color: white;
   font-size: 80px;
   font-weight: 700;
 }
-/* hero siction end */
-header .hero p {
+/* hero section end */
+header .hero-parent p {
   color: white;
   font-size: 22px;
   font-weight: 400;
@@ -96,7 +106,13 @@ header .hero p {
   border: none;
   border-radius: 10px;
   margin-top: 278px;
-
+  cursor: pointer;
+}
+.button-2:hover {
+  color: rgb(255, 255, 255) ;
+  background-color:#0043fa;
+  padding: 22px 57px;
+  
 }
 /* hero siction end */
 
@@ -214,6 +230,13 @@ header .hero p {
     display: block;
     margin: auto;
     background-color: white;
+    cursor: pointer;
+}
+.card-button:hover{
+    color:white ;
+    font-size: 15px;
+    padding:13px 110px ;
+    background-color: #2563EB;
 }
 
 /* card pro style */
@@ -295,6 +318,7 @@ header .hero p {
 .hackathon-parent .div-right h5{
        color: #575757;
        font-weight: 400;
+       padding-top: 5px;
 }
 
 /* hackathon section style end */
