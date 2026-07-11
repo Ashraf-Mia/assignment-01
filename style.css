@@ -127,7 +127,7 @@ header .hero p {
 .card-container .card .card-text{
     padding: 24px;
 }
-.card-container h5{
+.common-font{
     color: #2563EB;
     font-size: 12px;
     font-weight: 700;
@@ -144,6 +144,8 @@ header .hero p {
     font-weight:400;
 }
 /* speakers section end */
+
+
 /* spot section style */
 .secure-spot{
     text-align: center;
@@ -246,6 +248,56 @@ header .hero p {
 }
 /* spot section end */
 
+/* hackathon section style */
+.hackathon-section{
+    text-align: center;
+}
+.hackathon-parent{
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 30px 0 40px 0;
+    display: flex;
+    justify-content:space-between;
+}
+.hackathon-parent .div-left{
+    text-align: left;
+}
+.hackathon-parent .div-left p{
+    padding: 15px 0;
+}
+.hackathon-parent .div-left .block{
+    display: flex;
+    gap:20px;
+    padding-top: 20px;
+}
+.hackathon-parent .div-left .block h4{
+      color: #2563EB;
+    background-color: #E8ECFB;
+    border-radius: 30px;
+    padding: 7px 10px;
+}
+.hackathon-parent .div-right .box{
+     background-color:#F8F9FB ;
+     border: 1px solid #E5E7EB ;
+     border-radius: 10px;
+     padding: 20px 0px 0px 15px ;
+     text-align: left;
+}
+.hackathon-parent .div-right{
+     display: grid;
+     grid-template-columns: repeat(2, 250px);
+     gap: 15px;
+}
+.hackathon-parent .div-right h2{
+        color: #2563EB;
+}
+.hackathon-parent .div-right h5{
+       color: #575757;
+       font-weight: 400;
+}
+
+/* hackathon section style end */
 
 /* footer section style */
 footer{
